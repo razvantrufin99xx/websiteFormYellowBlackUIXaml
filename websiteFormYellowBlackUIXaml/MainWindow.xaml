@@ -1,0 +1,43 @@
+﻿<Window x:Class="websiteFormYellowBlackUIXaml.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:websiteFormYellowBlackUIXaml"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid Background="#FF424242">
+        <Rectangle HorizontalAlignment="Left" Height="314" Margin="452,102,0,0" Stroke="Black" VerticalAlignment="Top" Width="338" Fill="Black"/>
+        <Rectangle HorizontalAlignment="Left" Height="227" Margin="12,102,0,0" Stroke="Black" VerticalAlignment="Top" Width="435" Fill="Black"/>
+
+        <Rectangle HorizontalAlignment="Left" Height="78" Margin="10,17,0,0" Stroke="Black" VerticalAlignment="Top" Width="106" Fill="Black"/>
+        <Rectangle HorizontalAlignment="Left" Height="78" Margin="120,17,0,0" Stroke="Black" VerticalAlignment="Top" Width="106" Fill="Black"/>
+        <Rectangle HorizontalAlignment="Left" Height="78" Margin="230,17,0,0" Stroke="Black" VerticalAlignment="Top" Width="106" Fill="Black"/>
+        <Rectangle HorizontalAlignment="Left" Height="78" Margin="341,17,0,0" Stroke="Black" VerticalAlignment="Top" Width="106" Fill="Black"/>
+        <Rectangle HorizontalAlignment="Left" Height="33" Margin="463,117,0,0" Stroke="#FF137B60" VerticalAlignment="Top" Width="250" Fill="#FF292929"/>
+        <Rectangle HorizontalAlignment="Left" Height="80" Margin="10,336,0,0" Stroke="Black" VerticalAlignment="Top" Width="437" Fill="Black"/>
+        <Rectangle HorizontalAlignment="Left" Height="82" Margin="452,15,0,0" Stroke="Black" VerticalAlignment="Top" Width="338" Fill="Black"/>
+        <Rectangle HorizontalAlignment="Left" Height="204" Margin="265,113,0,0" Stroke="#FF21A58A" VerticalAlignment="Top" Width="171" Fill="#FF292929"/>
+        <Rectangle HorizontalAlignment="Left" Height="48" Margin="26,351,0,0" Stroke="#FF15A74D" VerticalAlignment="Top" Width="119" Fill="#FF292929"/>
+        <Rectangle HorizontalAlignment="Left" Height="48" Margin="150,352,0,0" Stroke="#FF15A74D" VerticalAlignment="Top" Width="128" Fill="#FF292929"/>
+        <Rectangle HorizontalAlignment="Left" Height="48" Margin="283,351,0,0" Stroke="#FF15A74D" VerticalAlignment="Top" Width="153" Fill="#FF292929"/>
+        <Rectangle HorizontalAlignment="Left" Height="32" Margin="463,276,0,0" Stroke="#FF137B60" VerticalAlignment="Top" Width="250" Fill="#FF292929"/>
+        <Rectangle HorizontalAlignment="Left" Height="33" Margin="718,117,0,0" Stroke="#FF137B60" VerticalAlignment="Top" Width="57" Fill="#FF292929"/>
+        <Rectangle HorizontalAlignment="Left" Height="33" Margin="718,275,0,0" Stroke="#FF137B60" VerticalAlignment="Top" Width="57" Fill="#FF292929"/>
+        <Rectangle HorizontalAlignment="Left" Height="64" Margin="65,23,0,0" Stroke="#FF18B595" VerticalAlignment="Top" Width="50" Fill="#FF292929"/>
+        <Rectangle HorizontalAlignment="Left" Height="64" Margin="15,23,0,0" Stroke="#FF18B595" VerticalAlignment="Top" Width="45" Fill="#FF292929"/>
+        <Rectangle HorizontalAlignment="Left" Height="64" Margin="171,23,0,0" Stroke="#FF18B595" VerticalAlignment="Top" Width="50" Fill="#FF292929"/>
+        <Rectangle HorizontalAlignment="Left" Height="64" Margin="121,23,0,0" Stroke="#FF18B595" VerticalAlignment="Top" Width="45" Fill="#FF292929"/>
+        <Rectangle HorizontalAlignment="Left" Height="64" Margin="283,23,0,0" Stroke="#FF18B595" VerticalAlignment="Top" Width="50" Fill="#FF292929"/>
+        <Rectangle HorizontalAlignment="Left" Height="64" Margin="233,23,0,0" Stroke="#FF18B595" VerticalAlignment="Top" Width="45" Fill="#FF292929"/>
+        <Rectangle HorizontalAlignment="Left" Height="64" Margin="396,23,0,0" Stroke="#FF18B595" VerticalAlignment="Top" Width="50" Fill="#FF292929"/>
+        <Rectangle HorizontalAlignment="Left" Height="64" Margin="346,23,0,0" Stroke="#FF18B595" VerticalAlignment="Top" Width="45" Fill="#FF292929"/>
+        <Rectangle HorizontalAlignment="Left" Height="64" Margin="463,23,0,0" Stroke="#FF137B60" VerticalAlignment="Top" Width="312" Fill="#FF292929"/>
+        <Rectangle HorizontalAlignment="Left" Height="45" Margin="26,113,0,0" Stroke="#FF21A58A" VerticalAlignment="Top" Width="230" Fill="#FF292929"/>
+        <Rectangle HorizontalAlignment="Left" Height="100" Margin="26,165,0,0" Stroke="#FF21A58A" VerticalAlignment="Top" Width="230" Fill="#FF292929"/>
+        <Rectangle HorizontalAlignment="Left" Height="115" Margin="463,155,0,0" Stroke="#FF137B60" VerticalAlignment="Top" Width="312" Fill="#FF292929"/>
+        <Rectangle HorizontalAlignment="Left" Height="91" Margin="463,313,0,0" Stroke="#FF137B60" VerticalAlignment="Top" Width="312" Fill="#FF292929"/>
+        <Rectangle HorizontalAlignment="Left" Height="45" Margin="26,272,0,0" Stroke="#FF0E7F39" VerticalAlignment="Top" Width="230" Fill="#FF292929"/>
+
+    </Grid>
+</Window>
